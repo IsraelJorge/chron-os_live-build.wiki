@@ -13,11 +13,19 @@
 
 # <div align="center">ChronOS - Projeto LiveBuild</div>
 
+### Introdução
+Seja bem vindo(a) a documentação oficial do projeto Live-Build ChronOS. Nessa documentação, você conhecerá todas as principais informações a respeito do nosso projeto. Será contemplado neste documento, os tópicos mais importantes relacionados ao desenvolvimento do trabalho. Dito isso, questões como: objetivo da distro, bases para o desenvolvimento, instalação e customização, serão abordados nos tópicos a seguir. Vamos lá? 
+<br>
 
-Seja bem vindo(a) a documentação oficial do projeto Live-Build ChronOS. Nessa documentação, voce conhecerá todas as principais informações a respeieto do nosso projeto, desde o conceito da por trás de sua criação, até o tutorial de instalação/utilização da nossa Distro. Vamo lá?!
+### 1. Surge o ChronOS!
+O ChronOS (o nome pode ser pronunciado simplesmente como Chronos), foi desenvolvido pelos alunos citados anteriormente no cabeçalho, no [Instituto Federal de Educação, Ciência e Tecnologia -  Campus Imperatriz ](https://imperatriz.ifma.edu.br/). O trabalho faz parte da avaliação da disciplina de Sistemas Operacionais do curso Bacharelado em Ciência da Computação.
 
-## 1. Conhecendo a Distribuição
-## 2. Base da Distro
-## 3. Ferramentas, Aplicações e Personalizações da Distro
-## 4. Instalação e Utilização
+O professor da matéria, Paulo Henrique S. Barbosa, requisitou a criação de uma distribuição baseada em Linux, que tinha como objetivo ser aplicada aos discentes do IFMA, em especial, os alunos que cursam Computação. Esse propósito se dá ao fato de que nem todos os laboratórios do campus estavam devidamente equipados com os aplicativos, programas e ferramentas que eram imprescindíveis para determinadas disciplinas que fazem parte da ementa do curso. Essa falta de compatibilidade entre as máquinas, resulta em situações complicadas aos professores, por terem que correr atrás dessas ferramentas, o que muitas vezes, comprometem a carga horária que era destinada a ministrar aulas.
+
+Tendo essas ideias como ponto de partida, a nossa distro tem como objetivo ser esse Sistema Operacional que estaria dando o suporte necessário para os alunos do Campus. Pois, além de ferramentas de desenvolvimento, a nossa Distro busca também acertar em performances eficientes, recursos importantes pré-instalados e claro, um visual que também chame a atenção dos minimalistas de plantão. A seguir, serão comentados conceitos técnicos que são importantes para a criação da nossa Distro.
+
+
+### 2. Base da Distro
+### 3. Ferramentas, Aplicações e Personalizações da Distro
+### 4. Instalação e Utilização
 
