@@ -19,7 +19,7 @@ Seja bem vindo(a) a documentação oficial do projeto Live-Build ChronOS. Nessa 
 
 ### 1. Surge o ChronOS!
 <div align="justify">
-O ChronOS (o nome pode ser pronunciado simplesmente como Chronos), foi desenvolvido pelos alunos citados anteriormente no cabeçalho, no [Instituto Federal de Educação, Ciência e Tecnologia -  Campus Imperatriz ](https://imperatriz.ifma.edu.br/). O trabalho faz parte da avaliação da disciplina de Sistemas Operacionais do curso Bacharelado em Ciência da Computação.
+O ChronOS (o nome pode ser pronunciado simplesmente como Chronos), foi desenvolvido pelos alunos citados anteriormente no cabeçalho, no Instituto Federal de Educação, Ciência e Tecnologia -  Campus Imperatriz. O trabalho faz parte da avaliação da disciplina de Sistemas Operacionais do curso Bacharelado em Ciência da Computação.
 </div>
 
 <div align="justify">
