@@ -1,7 +1,7 @@
 <img src="https://escolaeducacao.com.br/wp-content/uploads/2018/08/intituto-federal-maranhao-ifma-cursos.png" height="140">
 
 
-#### Alunos: [Gabriel da Silva Santos](https://github.com/gabriel-SSantos), [Gustavo Sousa Lima Passinho](https://github.com/gu5tvo), [Israel Jorge de Sousa](https://github.com/IsraelJorge), [Mariana de Oliveira Ribeiro](https://github.com/Mareanx), [Pedro Henrique Aguiar Brito dos Santos](https://github.com/pedroaguiarbs)
+#### Alunos: [Gabriel da Silva Santos](https://github.com/gabriel-SSantos), [Gustavo Sousa Lima Passinho](https://github.com/gu5tvo), [Israel Jorge de Sousa](https://github.com/IsraelJorge), [Mariana de Oliveira Ribeiro](https://github.com/Mareanx) e [Pedro Henrique Aguiar Brito dos Santos](https://github.com/pedroaguiarbs)
 
 #### Professor: Paulo Henrique S. Barbosa
 
