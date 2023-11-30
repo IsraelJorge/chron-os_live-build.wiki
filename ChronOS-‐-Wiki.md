@@ -40,7 +40,7 @@ Como os dois softwares têm a mesma proposta, os passos a serem seguidos serão 
 
 ### [VMware Workstation Player - Download](https://www.vmware.com/br/products/workstation-player/workstation-player-evaluation.html)
 
-#### [Oracle VM VirtualBox - Download](https://www.virtualbox.org/wiki/Downloads)
+### [Oracle VM VirtualBox - Download](https://www.virtualbox.org/wiki/Downloads)
 
 Com o download da VM, agora começaremos de fato do tutorial do ChronOS.
 
