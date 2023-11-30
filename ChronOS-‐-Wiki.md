@@ -2,7 +2,7 @@
 
 #### Alunos: [Gabriel da Silva Santos](https://github.com/gabriel-SSantos), [Gustavo Sousa Lima Passinho](https://github.com/gu5tvo), [Israel Jorge de Sousa](https://github.com/IsraelJorge), [Mariana de Oliveira Ribeiro](https://github.com/Mareanx) e [Pedro Henrique Aguiar Brito dos Santos](https://github.com/pedroaguiarbs)
 
-#### Professor: Paulo Henrique S. Barbosa
+#### Professor: [Paulo Henrique S. Barbosa](https://github.com/agenteph)
 
 #### Disciplina: Sistemas Operacionais
 
