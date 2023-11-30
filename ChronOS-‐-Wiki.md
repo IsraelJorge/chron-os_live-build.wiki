@@ -46,3 +46,14 @@ Com o download da VM, agora começaremos de fato do tutorial do ChronOS.
 
 ### Download da ISO
 
+Primeiramente, será necessário baixar a última versão do ChronOS. Acesse o link abaixo. Ele irá abrir uma página do Google Drive, em que você deverá clicar no botão azul escrito **download**.
+
+<p align="center">
+<img src="https://github.com/IsraelJorge/chron-os_live-build/assets/68868816/ecc7fd86-ea7d-4b85-9906-d89285c5774f" height="400">
+</p>
+
+Ele abrirá uma página falando que não foi possível fazer a verificação de vírus do arquivo, mas é só clicar no opção **fazer download mesmo assim**. Imediatamente ele começará a instalação.
+
+<p align="center">
+<img src="https://github.com/IsraelJorge/chron-os_live-build/assets/68868816/3f9b1491-5abc-404f-afae-922e9e2eae51" height="335">
+</p>
