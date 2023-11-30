@@ -35,9 +35,12 @@ Tendo essas ideias como ponto de partida, a nossa distro tem como objetivo ser e
 ### 3. Ferramentas, Aplicações e Personalizações da Distro
 ### 4. Instalação e Utilização
 
-Antes de tudo, vamos esclarecer algumas coisas. Nesse tutorial, será utilizado o aplicativo Oracle VM VirtualBox, um software de virtualização de código aberto que permite criar máquinas virtuais em um sistema hospedeiro. Para não estender demais o tutorial de utilização, será colocado o link de download da VM. Basta Seguir os Passos de instalação de acordo com o sistema operacional da sua máquina.
+Antes de tudo, vamos esclarecer algumas coisas. Nesse tutorial, será utilizado o aplicativo VMware Workstation Player, um software de virtualização de código aberto que permite criar máquinas virtuais em um sistema hospedeiro. Porém, a utilização da máquina virtual pode ser feita através de outros softwares, como o mais famoso Oracle VM VirtualBox. A escolha do aplicativo foi feita simplesmente por motivos de funcionamento, pois obtivemos melhores resultados usando a primeira opção. Para não estender demais o tutorial de utilização, será colocado o link de download das VMs, tanto a usada neste tutorial quanto da Oracle. Basta Seguir os Passos de instalação de acordo com o sistema operacional da sua máquina.
+Como os dois softwares têm a mesma proposta, os passos a serem seguidos serão bem similares entre um aplicativo e outro.
 
-#### [Download da VirtualBox!!!](https://www.virtualbox.org/wiki/Downloads)
+### [VMware Workstation Player - Download](https://www.vmware.com/br/products/workstation-player/workstation-player-evaluation.html)
+
+#### [Oracle VM VirtualBox - Download](https://www.virtualbox.org/wiki/Downloads)
 
 Com o download da VM, agora começaremos de fato do tutorial do ChronOS.
 
