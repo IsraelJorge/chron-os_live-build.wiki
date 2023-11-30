@@ -11,25 +11,21 @@
 
 # <div align="center">ChronOS - Projeto LiveBuild</div>
 
-### Introdução
 <div align="justify">
+
+### Introdução
+
 Seja bem vindo(a) a documentação oficial do projeto Live-Build ChronOS. Nessa documentação, você conhecerá todas as principais informações a respeito do nosso projeto. Será contemplado neste documento, os tópicos mais importantes relacionados ao desenvolvimento do trabalho. Dito isso, questões como: objetivo da distro, bases para o desenvolvimento, instalação e customização, serão abordados nos tópicos a seguir. Vamos lá? 
-</div>
+
 <br>
 
 ### 1. Surge o ChronOS!
-<div align="justify">
+
 O ChronOS (o nome pode ser pronunciado simplesmente como Chronos), foi desenvolvido pelos alunos citados anteriormente no cabeçalho, no Instituto Federal de Educação, Ciência e Tecnologia -  Campus Imperatriz. O trabalho faz parte da avaliação da disciplina de Sistemas Operacionais do curso Bacharelado em Ciência da Computação.
-</div>
 
-<div align="justify">
 O professor da matéria, Paulo Henrique S. Barbosa, requisitou a criação de uma distribuição baseada em Linux, que tinha como objetivo ser aplicada aos discentes do IFMA, em especial, os alunos que cursam Computação. Esse propósito se dá ao fato de que nem todos os laboratórios do campus estavam devidamente equipados com os aplicativos, programas e ferramentas que eram imprescindíveis para determinadas disciplinas que fazem parte da ementa do curso. Essa falta de compatibilidade entre as máquinas, resulta em situações complicadas aos professores, por terem que correr atrás dessas ferramentas, o que muitas vezes, comprometem a carga horária que era destinada a ministrar aulas.
-</div>
 
-<div align="justify">
 Tendo essas ideias como ponto de partida, a nossa distro tem como objetivo ser esse Sistema Operacional que estaria dando o suporte necessário para os alunos do Campus. Pois, além de ferramentas de desenvolvimento, a nossa Distro busca também acertar em performances eficientes, recursos importantes pré-instalados e claro, um visual que também chame a atenção dos minimalistas de plantão. A seguir, serão comentados conceitos técnicos que são importantes para a criação da nossa Distro.
-</div>
-
 
 ### 2. Base da Distro
 ### 3. Ferramentas, Aplicações e Personalizações da Distro
@@ -44,16 +40,135 @@ Como os dois softwares têm a mesma proposta, os passos a serem seguidos serão 
 
 Com o download da VM, agora começaremos de fato do tutorial do ChronOS.
 
-### Download da ISO
+***
 
-Primeiramente, será necessário baixar a última versão do ChronOS. Acesse o link abaixo. Ele irá abrir uma página do Google Drive, em que você deverá clicar no botão azul escrito **download**.
+### 4.1 Download da ISO
+
+Primeiramente, será necessário baixar a última versão do ChronOS. Acesse o link abaixo.
+
+#### <a href="https://drive.google.com/file/d/1jKMVLyySp7l078Cs5R5R-ozTj4a9hyf9/view?usp=drive_link" target="_blank">ChronOS - Download</a>
+
+Ele irá abrir uma página do Google Drive, em que você deverá clicar no botão azul escrito **_Download_**.
 
 <p align="center">
 <img src="https://github.com/IsraelJorge/chron-os_live-build/assets/68868816/ecc7fd86-ea7d-4b85-9906-d89285c5774f" height="400">
 </p>
 
-Ele abrirá uma página falando que não foi possível fazer a verificação de vírus do arquivo, mas é só clicar no opção **fazer download mesmo assim**. Imediatamente ele começará a instalação.
+Ele abrirá uma página falando que não foi possível fazer a verificação de vírus do arquivo, mas é só clicar no opção **_Fazer download mesmo assim_**. Imediatamente ele começará a instalação.
 
 <p align="center">
 <img src="https://github.com/IsraelJorge/chron-os_live-build/assets/68868816/3f9b1491-5abc-404f-afae-922e9e2eae51" height="335">
 </p>
+
+### 4.2 Live Build
+
+O Live Build é a ferramenta essencial por trás da criação da distribuição Chron-OS. Ele oferece um método simplificado para construir imagens do sistema operacional ao vivo, permitindo uma personalização extensiva de pacotes, configurações e aparência.
+
+#### Como configurar o Live Build
+
+1. **Pré-requisitos:**
+   Certifique-se de ter instalado o Live Build em seu sistema. Caso contrário, você pode instalá-lo executando:
+   ```
+   sudo apt install live-build schroot -y
+   ```
+3. **Configuração:**
+   Para Configurar o Live Build execute o script:
+   ```
+   chmod +x lb_config.sh
+   ./lb_config
+   ```
+#### Personalize as configurações:
+Explore o diretório ``config`` para ajustar as configurações da distribuição de acordo com suas preferências. Isso inclui a seleção de pacotes, configurações de sistema e personalizações visuais.
+
+#### Principais Pastas do Projeto Chron-OS
+
+Ao explorar o repositório do Chron-OS, você encontrará várias pastas que desempenham papéis cruciais no processo de construção da distribuição. Abaixo, destacamos as principais pastas e seus propósitos dentro do projeto:
+
+- bootloaders:
+  - A pasta `bootloaders` contém configurações e arquivos relacionados ao carregamento do sistema operacional.
+- includes.chroot_after_packages:
+  - Na pasta `includes.chroot_after_packages`, você encontrará arquivos que são copiados para o sistema após a instalação dos pacotes.
+- includes.installer:
+  - A pasta `includes.installer` contém arquivos que são incorporados ao instalador da distribuição.
+- package-lists:
+  - A pasta `package-lists` contém listas de pacotes que serão incluídos na distribuição Chron-OS. 
+- packages.chroot:
+  - A pasta `packages.chroot` contém scripts e arquivos que são copiados para o sistema durante a fase de construção da distribuição, antes da instalação dos pacotes.
+
+### 4.3 Instalação e Configração da Distro na VM
+
+Após a instalação da máquina virtual, abra o aplicativo e aparecerá a seguinte tela abaixo. Nela, você deve clicar na opção "Create a New Virtual Machine”.
+
+<p align="center">
+<img src="https://github.com/IsraelJorge/chron-os_live-build/assets/68868816/d54069c4-c497-4c29-a832-e35427d409e9" height="400">
+</p>
+<br>
+
+Após escolher essa opção, o programa vai gerar uma tela com 3 opções a serem escolhidas. A primeira permite o programa carregar uma ISO vinda de um dispositivo de armazenamento externo, como um pendrive. A segunda opção vai carregar uma ISO que foi salva diretamente no armazenamento da sua máquina. E a terceira permite carregar a ISO posteriormente.
+
+No meu caso, eu baixei a ISO diretamente no meu computador, então vou com a segunda opção (Se você baixou a ISO em um pendrive, selecione a primeira opção que o resto das configurações serão as mesma que eu farei). Selecione **_Next_**.
+
+<p align="center">
+<img src="https://github.com/IsraelJorge/chron-os_live-build/assets/68868816/1d8fcea3-cd7c-4c81-9fab-948787483d3f" height="400">
+</p>
+<br>
+
+Após ter selecionado, o programa vai pedir que voce informe qual sistema operacional está sendo instalado. Como o caso é um sistema com um kernel Linux, selecione a 2ª opção. Em seguida, coloque qual versão do sistema. Como o ChronOS foi construído em cima de um distribuição Debian, selecione a opção mais recente da mesma, o Debian 12 versão 64 bits. Selecione **_Next_**.
+
+<p align="center">
+<img src="https://github.com/IsraelJorge/chron-os_live-build/assets/68868816/2003fabf-3297-43bd-84ba-ae653683f624" height="400">
+</p>
+<br>
+
+Seguindo, ele vai pedir que você nomeie o nome da Máquina Virtual, eu coloquei ChronOS pra ficar de acordo com o projeto, mas fique a vontade pra colocar qualquer nome. Selecione **_Next_**.
+
+<p align="center">
+<img src="https://github.com/IsraelJorge/chron-os_live-build/assets/68868816/f785a2b3-df2f-45bf-9dae-9c7e2869b09e" height="400">
+</p>
+<br>
+
+Nessa janela, você poderá customizar a quantidade de memória reservada para o sistema. Aqui vai da preferência de cada usuário, mas para melhores performances, recomendo sempre colocar uma quantidade maior ou igual sugerida pelo aplicativo. Selecione **_Next_**.
+
+<p align="center">
+<img src="https://github.com/IsraelJorge/chron-os_live-build/assets/68868816/90f68621-6a72-46a3-a3e8-5b92fec174fc" height="400">
+</p>
+<br>
+
+Aqui um sistema de mostra um simples relatório de como ficaram as configurações que voce escolheu, voce pode voltar caso queira mudar alguma coisa. Selecione **_Finish_**.
+
+<p align="center">
+<img src="https://github.com/IsraelJorge/chron-os_live-build/assets/68868816/58af57c4-d9af-4dfc-943c-62a26aab5668" height="400">
+</p>
+<br>
+
+Aqui é só uma janela com informações sobre o aplicativo. Selecione **_Close_**.
+
+<p align="center">
+<img src="https://github.com/IsraelJorge/chron-os_live-build/assets/68868816/59927bc7-d824-486c-a8ac-626a7cdba6bb" height="400">
+</p>
+<br>
+
+Após isso, imediatamente a máquina Virtual começa a instalação do ChronOS. Aqui é uma tela de Boot, ela te mostra opções de instalação do sistema. Selecione a primeira opção.
+
+<p align="center">
+<img src="https://github.com/IsraelJorge/chron-os_live-build/assets/68868816/47a2cfd2-1544-473e-9b0d-938c8abff294" height="400">
+</p>
+<br>
+
+Após isso, imediatamente começa a instalação de todas as dependências da Distro, aqui é só aguardar a instalação terminar.
+
+<p align="center">
+<img src="https://github.com/IsraelJorge/chron-os_live-build/assets/68868816/41132f20-ad08-4c13-8a9a-52791b3cee16" height="400">
+</p>
+<br>
+
+E finalmente, terminando a instalação, você já é colocado imediatamente na tela de início da Distro. Bem vindo ao ChronOS!
+
+<p align="center">
+<img src="https://github.com/IsraelJorge/chron-os_live-build/assets/68868816/0e3d876a-b3df-4a01-918b-4773dee113d7" height="400">
+</p>
+<br>
+
+
+
+</div>
