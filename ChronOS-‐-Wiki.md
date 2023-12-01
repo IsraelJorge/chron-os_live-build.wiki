@@ -28,6 +28,27 @@ O professor da matéria, Paulo Henrique S. Barbosa, requisitou a criação de um
 Tendo essas ideias como ponto de partida, a nossa distro tem como objetivo ser esse Sistema Operacional que estaria dando o suporte necessário para os alunos do Campus. Pois, além de ferramentas de desenvolvimento, a nossa Distro busca também acertar em performances eficientes, recursos importantes pré-instalados e claro, um visual que também chame a atenção dos minimalistas de plantão. A seguir, serão comentados conceitos técnicos que são importantes para a criação da nossa Distro.
 
 ### 2. Base da Distro
+
+A implementação da distribuição ChronOs teve origem a partir de um "fork" da Debian, decisão fundamentada nas diversas vantagens que essa sólida base oferece. Aqui estão os motivos que tornaram a Debian a escolha ideal como ponto de partida para a ChronOs:
+
+* **Arquiteturas Suportadas**
+A Debian destaca-se por oferecer suporte a diversas arquiteturas, abrangendo AMD64, Intel 6, Intel x86, ARM, entre outras. Essa versatilidade permite à ChronOs adaptar-se a uma ampla variedade de dispositivos e sistemas.
+
+* **Comunidade Ativa**
+A Debian abriga uma comunidade ativa e engajada. Isso se traduz em suporte eficiente, fóruns vibrantes e documentação extensiva. A colaboração constante permite que a ChronOs beneficie-se do conhecimento coletivo da comunidade Debian, garantindo uma experiência de usuário aprimorada e soluções rápidas para possíveis desafios.
+
+* **Base para Outras Distribuições**
+A Debian é reconhecida como a base de várias distribuições Linux populares, sendo um testemunho de sua confiabilidade e adaptabilidade. Isso confere à ChronOs a confiança de estar construída sobre uma base sólida, com a possibilidade de aproveitar inovações e boas práticas estabelecidas pela Debian.
+
+* **Estabilidade e Segurança**
+A Debian é reconhecida por sua estabilidade e foco em segurança, sendo concebida para atender uma ampla variedade de dispositivos, desde laptops a servidores. Essa característica é fundamental para garantir uma experiência confiável e protegida aos usuários da ChronOs.
+
+* **Software Livre**
+A Debian adere estritamente aos princípios do software livre, fornecendo um sistema operacional que é não apenas de código aberto, mas também incentiva a liberdade de modificação. Isso possibilita que a ChronOs mantenha o compromisso com a transparência e personalização que caracteriza o universo do software livre.
+
+Logo, a Debian serve como uma base sólida e versátil para a ChronOs, oferecendo suporte a uma ampla gama de hardware, colaboração ativa da comunidade, confiabilidade, segurança e a adesão aos princípios do software livre. Esses elementos combinados contribuem significativamente para a qualidade e adaptabilidade da nossa distribuição.
+
+
 ### 3. Ferramentas, Aplicações e Personalizações da Distro
 ### 4. Instalação e Utilização
 
