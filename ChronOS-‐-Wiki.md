@@ -49,7 +49,32 @@ A Debian adere estritamente aos princípios do software livre, fornecendo um sis
 Logo, a Debian serve como uma base sólida e versátil para a ChronOs, oferecendo suporte a uma ampla gama de hardware, colaboração ativa da comunidade, confiabilidade, segurança e a adesão aos princípios do software livre. Esses elementos combinados contribuem significativamente para a qualidade e adaptabilidade da nossa distribuição.
 
 
-### 3. Ferramentas, Aplicações e Personalizações da Distro
+### 3. ChronOs: Uma Distribuição para Acadêmicos de Ciência da Computação
+A ChronOs foi desenvolvida especificamente para atender às necessidades dos acadêmicos de Ciência da Computação, fornecendo um ambiente completo e otimizado para suas atividades de estudo e desenvolvimento. Os softwares essenciais incluídos na distribuição são:
+
+* **Visual Studio Code (VSCode):**  Um editor de código simplificado com suporte completo para operações de desenvolvimento, como depuração, execução de tarefas e controle de versão.
+
+* **Packet Tracer:** Uma ferramenta gratuita desenvolvida pela Cisco, dedicada ao estudo de equipamentos de redes e seus protocolos.
+
+* **Wireshark:** Um analisador de protocolo de rede que permite uma visão detalhada das atividades na rede em um nível microscópico.
+
+* **Net-Tools:** Um conjunto de ferramentas básicas de rede essenciais para diagnósticos e configurações de rede.
+
+* **Star UML:** Um modelador de software ágil e conciso, auxiliando os acadêmicos na criação de diagramas e representações visuais de seus projetos.
+
+* **Eclipse:** Um IDE conhecido por seu Ambiente de Desenvolvimento Integrado Java (IDE), oferecendo suporte abrangente para diversas linguagens de programação.
+
+* **XAMPP:** Uma compilação de softwares livres, equivalente a uma distribuição Linux, fornecendo um ambiente de servidor web completo. Licenciado sob os termos da GNU General Public Licence.
+
+* **GIMP:** Editor de imagens multiplataforma, disponível para GNU/Linux, macOS, Windows e outros sistemas operacionais. O GIMP é software livre, permitindo modificações e distribuição do código fonte.
+
+* **Google Chrome:** Navegador da web gratuito para desktops e dispositivos móveis, oferecendo uma experiência de navegação rápida e integrada.
+
+* **Firefox:**  Um navegador respaldado por uma organização sem fins lucrativos, destacando-se por não vender dados pessoais para anunciantes e por seu compromisso com a proteção da privacidade dos usuários.
+
+
+
+
 ### 4. Instalação e Utilização
 
 Antes de tudo, vamos esclarecer algumas coisas. Nesse tutorial, será utilizado o aplicativo VMware Workstation Player, um software de virtualização de código aberto que permite criar máquinas virtuais em um sistema hospedeiro. Porém, a utilização da máquina virtual pode ser feita através de outros softwares, como o mais famoso Oracle VM VirtualBox. A escolha do aplicativo foi feita simplesmente por motivos de funcionamento, pois obtivemos melhores resultados usando a primeira opção. Para não estender demais o tutorial de utilização, será colocado o link de download das VMs, tanto a usada neste tutorial quanto da Oracle. Basta Seguir os Passos de instalação de acordo com o sistema operacional da sua máquina.
