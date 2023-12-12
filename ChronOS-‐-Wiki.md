@@ -62,13 +62,7 @@ A ChronOs foi desenvolvida especificamente para atender às necessidades dos aca
 
 * **Star UML:** Um modelador de software ágil e conciso, auxiliando os acadêmicos na criação de diagramas e representações visuais de seus projetos.
 
-* **Eclipse:** Um IDE conhecido por seu Ambiente de Desenvolvimento Integrado Java (IDE), oferecendo suporte abrangente para diversas linguagens de programação.
-
-* **XAMPP:** Uma compilação de softwares livres, equivalente a uma distribuição Linux, fornecendo um ambiente de servidor web completo. Licenciado sob os termos da GNU General Public Licence.
-
 * **GIMP:** Editor de imagens multiplataforma, disponível para GNU/Linux, macOS, Windows e outros sistemas operacionais. O GIMP é software livre, permitindo modificações e distribuição do código fonte.
-
-* **Google Chrome:** Navegador da web gratuito para desktops e dispositivos móveis, oferecendo uma experiência de navegação rápida e integrada.
 
 * **Firefox:**  Um navegador respaldado por uma organização sem fins lucrativos, destacando-se por não vender dados pessoais para anunciantes e por seu compromisso com a proteção da privacidade dos usuários.
 
