@@ -209,6 +209,14 @@ E finalmente, terminando a instalação, você já é colocado imediatamente na 
 </p>
 <br>
 
+### Conclusão
+
+O projeto ChronOS mudou bastante desde sua concepção no início do nosso período. Nos deparamos com alguns impasses que impediram a instalação de certos programas que buscávamos encontrar na distro no começo, como por exemplo o Cisco Packet Tracer. Porém, conseguimos algo bastante consistente com aquilo que nos foi proposto. 
+
+Como estudantes do Curso de Ciência da Computação, a realização desse trabalho foi com certeza um dos pontos a serem destacados na nossa grade curricular, pois muita das vezes temos o comportamento de ver a área de tecnologia só pelos famosos setores de desenvolvimento de softwares para web, e ter a possibilidade de fazer trabalhos assim nos tira um pouco dessa "bolha" em que estamos contidos.
+
+O projeto do ChronOS ainda tem muito a evoluir, mas com certeza teve muito a agregar em valor a nós estudantes.
+
 
 
 </div>
