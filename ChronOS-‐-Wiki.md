@@ -86,7 +86,7 @@ Com o download da VM, agora começaremos de fato do tutorial do ChronOS.
 
 Primeiramente, será necessário baixar a última versão do ChronOS. Acesse o link abaixo.
 
-#### <a href="https://drive.google.com/file/d/1jKMVLyySp7l078Cs5R5R-ozTj4a9hyf9/view?usp=drive_link" target="_blank">ChronOS - Download</a>
+#### <a href="https://drive.google.com/file/d/1TB2SpmWnEsmooY7GPGt3TvDiMFB_e2i3/view">ChronOS - Download</a>
 
 Ele irá abrir uma página do Google Drive, em que você deverá clicar no botão azul escrito **_Download_**.
 
